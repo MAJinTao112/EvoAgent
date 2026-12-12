@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.venv/
+.idea/
+.DS_Store
+
+# 本地求职材料及其生成脚本
+/EvoAgent-*简历*
+/EvoAgent-项目经历.*
+/build_resume.py
+/build_project_experience.py
+
